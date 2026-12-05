@@ -47,9 +47,8 @@ As capturas originais tinham dados pessoais de pacientes e nomes de profissionai
 
 ## Pontos de atenção para o Dental Hub
 
-- A janela de detalhes mostra CPF, endereço e carteirinha a qualquer pessoa que abre a consulta. No Dental Hub, o que cada perfil vê segue o [modelo-de-permissoes.md](../../../../security/modelo-de-permissoes.md) e o princípio de usar só o necessário de [seguranca-e-lgpd.md](../../../../security/seguranca-e-lgpd.md).
+- A janela de detalhes mostra CPF, endereço e carteirinha logo ao abrir a consulta. No Dental Hub, o que cada perfil vê segue o [modelo-de-permissoes.md](../../../../security/modelo-de-permissoes.md) e o princípio de usar só o necessário de [seguranca-e-lgpd.md](../../../../security/seguranca-e-lgpd.md).
 - Convênio, plano e carteirinha não se aplicam ao MVP, que atende só particular ([visao.md](../../../../visao.md)).
-
-- A referência indica o estado **só pela cor**. A SPEC-001 (H1, critério 5) e o design system exigem cor **e** nome **e** ícone.
+- Na grade, o estado aparece **só pela cor** (o nome só aparece no detalhe). A SPEC-001 (H1, critério 5) e o design system exigem cor **e** nome **e** ícone.
 - A grade de 5 minutos é um dado para a dúvida **D2** da SPEC-001, que hoje propõe 15 minutos. A decisão continua na spec.
 - A referência usa quatro cores, e a tabela de H3 da SPEC-001 tem oito estados (Marcado, Confirmado, Chegou, Em atendimento, Atendido, Faltou, Cancelado, Remarcado). As cores e ícones de cada um seguem pendentes no [design-system.md](../../../../standards/design-system.md#pendências).
