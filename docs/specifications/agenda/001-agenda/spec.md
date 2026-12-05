@@ -1,4 +1,4 @@
-# Spec 001 · Agenda
+# SPEC-001 · Agenda
 
 **Status:** rascunho, aguardando aprovação · **Criada em:** 05/12/2026 · **Módulo:** Agenda
 
@@ -12,7 +12,7 @@ Hoje a clínica piloto marca consultas pelo WhatsApp e anota os pacientes num ca
 
 **Objetivo:** a recepção marca, remarca e acompanha consultas mais depressa do que no caderno, sem erro de horário duplicado e sem perder o histórico.
 
-**Regra de ouro (Constituição, Princípio VI):** o sistema nunca cancela nem remarca sozinho. Ele sugere; a pessoa decide, e fica registrado quem decidiu.
+**Regra de ouro ([princípio "A pessoa decide"](../../../visao.md#princípios-do-produto)):** o sistema nunca cancela nem remarca sozinho. Ele sugere; a pessoa decide, e fica registrado quem decidiu.
 
 ---
 
