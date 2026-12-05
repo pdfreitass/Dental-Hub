@@ -12,6 +12,10 @@ Visão dia, semana e mês por dentista e por cadeira; arrastar para remarcar; en
 |---|---|---|
 | [SPEC-001](001-agenda/spec.md) | Agenda | Rascunho · 6 dúvidas abertas |
 
+## Referências visuais
+
+- [Agenda atual da clínica](001-agenda/referencias/README.md): capturas anonimizadas usadas como inspiração para a SPEC-001.
+
 ## Pendências
 
 - [ ] Responder as dúvidas D1 a D6 da SPEC-001.

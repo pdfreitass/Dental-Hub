@@ -12,6 +12,10 @@ A [SPEC-001](../agenda/001-agenda/spec.md) já prevê o **cadastro rápido** (s�
 
 Nenhuma especificação ainda.
 
+## Referências visuais
+
+- [Pacientes no sistema atual](referencias/README.md): capturas anonimizadas indicadas como referência para a aba de pacientes.
+
 ## Pendências
 
 - [ ] Escrever a spec de Pacientes (fase 1 do [Roadmap](../../Roadmap.md)).
